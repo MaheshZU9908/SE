@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Application Form</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Job Application Form</h1>
+        <p>Please fill in the details carefully.</p>
+        <hr>
+    </header>
+
+    <!-- Job Application Form Starts -->
+    <section>
+        <h2>Personal Details</h2>
+
+        <form action="#" method="post">
+
+            <!-- Full Name -->
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" 
+                   placeholder="Enter your full name" 
+                   required maxlength="50"><br><br>
+
+            <!-- Email -->
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" 
+                   placeholder="example@email.com" 
+                   required><br><br>
+
+            <!-- Password -->
+            <label for="password">Create Password:</label><br>
+            <input type="password" id="password" name="password" 
+                   placeholder="Enter password" 
+                   required minlength="6"><br><br>
+
+            <!-- Phone Number -->
+            <label for="phone">Mobile Number:</label><br>
+            <input type="number" id="phone" name="phone" 
+                   placeholder="10-digit number" 
+                   required min="1000000000" max="9999999999"><br><br>
+
+            <!-- Date of Birth -->
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+            <!-- Gender (Radio Buttons) -->
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="Male" required> Male<br>
+            <input type="radio" name="gender" value="Female"> Female<br>
+            <input type="radio" name="gender" value="Other"> Other<br><br>
+
+            <!-- Skills (Checkboxes) -->
+            <label>Technical Skills:</label><br>
+            <input type="checkbox" name="skills" value="C"> C<br>
+            <input type="checkbox" name="skills" value="Java"> Java<br>
+            <input type="checkbox" name="skills" value="Python"> Python<br>
+            <input type="checkbox" name="skills" value="HTML"> HTML<br><br>
+
+            <!-- Experience -->
+            <label for="experience">Years of Experience:</label><br>
+            <input type="number" id="experience" name="experience" 
+                   min="0" max="20" required><br><br>
+
+            <!-- Resume Upload -->
+            <label for="resume">Upload Resume:</label><br>
+            <input type="file" id="resume" name="resume" required><br><br>
+
+            <!-- Submit and Reset -->
+            <input type="submit" value="Apply">
+            <input type="reset" value="Reset">
+
+        </form>
+    </section>
+    <!-- Job Application Form Ends -->
+
+</body>
+</html>
